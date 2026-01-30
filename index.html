@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Data Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="outer">
+        <h2>Personal Data Manager</h2>
+        <div class="manager">
+
+            <form>
+                <div class="title">
+                    <p>Title</p>
+                    <input id="exp_t" type="text" placeholder="Name Of Title">
+                </div>
+
+                <div class="title">
+                    <p>Enter the Amount</p>
+                    <input id="amu_t" type="number" value="0">
+                </div>
+
+                <div class="drop">
+                    <p>Select Category</p>
+                    <select name="category" id="type_c">
+                        <option>gym</option>
+                        <option>food</option>
+                        <option>travel</option>
+                        <option>savings</option>
+                        <option>rent</option>
+                        <option>shopping</option>
+                    </select>
+                </div>
+
+                <div id="btn1" style="text-align: center;">
+                    <button class="btn"type="submit">Add</button>
+                </div>
+
+                <div id="result">
+                    list summary
+                </div>
+            </form>
+
+        </div>
+    </div>
+
+    <script type="module" src="./js/app.js"></script>
+    <script type="module" src="./storage.js"></script>
+    <script type="module" src="./logic.js"></script>
+    <script type="module" src="./state.js"></script>
+    <script type="module" src="./ui.js"></script>
+</body>
+</html>
